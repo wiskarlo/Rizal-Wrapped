@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home — Rizal Wrapped</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..900;1,9..40,700&family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-dot"></span>
+          <span>RIZAL WRAPPED</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-tabs" id="nav-tabs" aria-label="Main navigation">
+          <a href="index.html" class="nav-tab active">Home</a>
+          <a href="wrapped.html" class="nav-tab">J.P. Rizal's Wrapped</a>
+          <a href="quiz.html" class="nav-tab">Knowledge Check</a>
+          <a href="archive.html" class="nav-tab">Archive &amp; Network</a>
+          <a href="archetype.html" class="nav-tab">Rizal Archetype</a>
+          <a href="about.html" class="nav-tab">About &amp; References</a>
+          <button
+            class="share-pill mobile-share"
+            id="mobile-share-btn"
+            title="Copy shareable link"
+          >
+            Share Link
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="tab-panel active">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <h1 class="hero-heading">
+              Decoding the <span class="text-acid">Polymath</span> Behind the
+              Monument
+            </h1>
+            <p class="hero-lead" style="text-align: justify">
+              <strong>José Protasio Rizal Mercado y Alonso Realonda</strong>
+              (June 19, 1861 – December 30, 1896) was a Filipino physician,
+              writer, and key member of the Propaganda Movement. Rizal is not an
+              unreachable myth like others thought he would be, but rather a
+              disciplined student who studied, budgeted, wrote, and networked
+              across continents.
+            </p>
+            <div class="hero-cta-row">
+              <a href="wrapped.html" class="btn-secondary"
+                >Launch Rizal Wrapped</a
+              >
+              <a href="archetype.html" class="btn-secondary"
+                >Find Your Archetype</a
+              >
+              <a href="quiz.html" class="btn-secondary">Take Knowledge Check</a>
+            </div>
+          </div>
+          <div class="hero-stats-grid">
+            <div class="mini-stat">
+              <span class="mini-val">1861</span>
+              <span class="mini-label">Born June 19 in Calamba, Laguna</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-val">1882</span>
+              <span class="mini-label"
+                >Sailed alone on SS <em>Salvadora</em> to Spain</span
+              >
+            </div>
+            <div class="mini-stat">
+              <span class="mini-val">2</span>
+              <span class="mini-label"
+                >Landmark novels: <em>Noli Me Tangere</em> (1887) &amp;
+                <em>El Filibusterismo</em> (1891)</span
+              >
+            </div>
+            <div class="mini-stat">
+              <span class="mini-val">35</span>
+              <span class="mini-label"
+                >Age of execution in Luneta Park, Dec 30, 1896</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <h2 class="section-title">Explore the Dashboard</h2>
+          <div class="feature-grid">
+            <a href="wrapped.html" class="feature-card">
+              <span class="feat-badge">SPOTIFY-STYLE STORY</span>
+              <h3>Rizal Wrapped</h3>
+              <p style="text-align: justify">
+                10 auto-advancing, swipeable data slides featuring styles
+                inspired by the recently concluded
+                <strong>Spotify Wrapped 2026</strong> featuring his polyglot
+                era, global route, Madrid budget bars, letter network, and
+                per-card PNG downloads.
+              </p>
+            </a>
+            <a href="archetype.html" class="feature-card">
+              <span class="feat-badge">PERSONALITY MATCH</span>
+              <h3>What's Your Rizal Archetype?</h3>
+              <p style="text-align: justify">
+                A 5-question interactive quiz revealing which side of Rizal's
+                mind matches you best, with relatable questions, result card,
+                and PNG export.
+              </p>
+            </a>
+            <a href="quiz.html" class="feature-card">
+              <span class="feat-badge">INTERACTIVE ASSESSMENT</span>
+              <h3>10-Question Historical Quiz</h3>
+              <p style="text-align: justify">
+                Test your mastery of real dates, ships, degrees, and works of
+                the late hero, Jose P. Rizal with instant explanations and a
+                shareable score card.
+              </p>
+            </a>
+          </div>
+        </div>
+        <button
+          class="share-pill desktop-share"
+          id="header-share-btn"
+          title="Copy shareable link"
+        >
+          Share Link
+        </button>
+      </section>
+    </main>
+
+    <div class="toast-banner" id="toast" aria-live="polite"></div>
+    <script src="../scripts/common.js"></script>
+  </body>
+</html>

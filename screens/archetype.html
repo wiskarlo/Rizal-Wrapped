@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rizal Archetype — Rizal Wrapped</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..900;1,9..40,700&family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-dot"></span>
+          <span>RIZAL WRAPPED</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-tabs" id="nav-tabs" aria-label="Main navigation">
+          <a href="index.html" class="nav-tab">Home</a>
+          <a href="wrapped.html" class="nav-tab">J.P. Rizal's Wrapped</a>
+          <a href="quiz.html" class="nav-tab">Knowledge Check</a>
+          <a href="archive.html" class="nav-tab">Archive &amp; Network</a>
+          <a href="archetype.html" class="nav-tab">Rizal Archetype</a>
+          <a href="about.html" class="nav-tab">About &amp; References</a>
+          <button
+            class="share-pill mobile-share"
+            id="mobile-share-btn"
+            title="Copy shareable link"
+          >
+            Share Link
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="tab-panel active">
+        <div class="quiz-page-card">
+          <div id="arch-start-screen" class="start-screen">
+            <p class="eyebrow">PERSONALITY MATCH</p>
+            <h1
+              class="hero-heading"
+              style="font-size: clamp(32px, 4.5vw, 44px)"
+            >
+              What's Your <span class="text-acid">Rizal</span> Archetype?
+            </h1>
+            <p class="hero-lead" style="max-width: 560px; margin: 0 auto 24px">
+              José Rizal wore many hats: the disciplined polyglot, the fearless
+              writer, the community-focused scientist, and the loyal
+              correspondent. Answer 5 quick scenarios to discover which side of
+              his mind you channel most.
+            </p>
+            <div
+              class="hero-stats-grid"
+              style="max-width: 440px; margin: 0 auto 28px"
+            >
+              <div class="mini-stat">
+                <span class="mini-val" style="font-size: 26px">5</span>
+                <span class="mini-label">Quick scenario questions</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-val" style="font-size: 26px">4</span>
+                <span class="mini-label">Unique Rizal archetypes</span>
+              </div>
+            </div>
+            <button class="btn-primary" id="arch-start-btn">Start Now</button>
+          </div>
+
+          <div id="arch-active-wrap" class="hidden">
+            <div class="quiz-header">
+              <div>
+                <p class="eyebrow">PERSONALITY MATCH</p>
+                <h1 class="section-title" style="margin-bottom: 4px">
+                  What's Your Rizal Archetype?
+                </h1>
+                <p class="muted-text">
+                  Pick the response that feels most like you.
+                </p>
+              </div>
+              <div class="quiz-progress-pill" id="arch-progress-pill">
+                Question 1 of 5
+              </div>
+            </div>
+
+            <div id="arch-body">
+              <div class="quiz-bar">
+                <div class="quiz-bar-fill" id="arch-bar-fill"></div>
+              </div>
+              <h2 class="quiz-q-title" id="arch-q-title"></h2>
+              <div class="quiz-opt-list" id="arch-opt-list"></div>
+            </div>
+
+            <div id="arch-result" class="hidden">
+              <p class="eyebrow">YOUR RIZAL ARCHETYPE</p>
+              <h2
+                class="score-big"
+                id="arch-result-title"
+                style="font-size: clamp(32px, 5vw, 46px)"
+              >
+                The Polymath
+              </h2>
+              <p
+                class="muted-text"
+                id="arch-result-tag"
+                style="
+                  color: var(--acid);
+                  font-weight: 800;
+                  margin-bottom: 12px;
+                "
+              ></p>
+              <p class="hero-lead" id="arch-result-desc"></p>
+              <div class="hero-cta-row">
+                <button class="btn-primary" id="download-arch-png">
+                  Download Archetype Card (PNG)
+                </button>
+                <button class="btn-secondary" id="copy-arch-link">
+                  Share Result Link
+                </button>
+                <button class="btn-secondary" id="restart-arch-btn">
+                  Retake Quiz
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast-banner" id="toast" aria-live="polite"></div>
+    <script src="../scripts/common.js"></script>
+    <script src="../scripts/archetype.js"></script>
+  </body>
+</html>

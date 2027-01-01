@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Knowledge Check — Rizal Wrapped</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..900;1,9..40,700&family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-dot"></span>
+          <span>RIZAL WRAPPED</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-tabs" id="nav-tabs" aria-label="Main navigation">
+          <a href="index.html" class="nav-tab">Home</a>
+          <a href="wrapped.html" class="nav-tab">J.P. Rizal's Wrapped</a>
+          <a href="quiz.html" class="nav-tab active">Knowledge Check</a>
+          <a href="archive.html" class="nav-tab">Archive &amp; Network</a>
+          <a href="archetype.html" class="nav-tab">Rizal Archetype</a>
+          <a href="about.html" class="nav-tab">About &amp; References</a>
+          <button
+            class="share-pill mobile-share"
+            id="mobile-share-btn"
+            title="Copy shareable link"
+          >
+            Share Link
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="tab-panel active">
+        <div class="quiz-page-card">
+          <div id="quiz-start-screen" class="start-screen">
+            <p class="eyebrow">KNOWLEDGE CHECK</p>
+            <h1
+              class="hero-heading"
+              style="font-size: clamp(32px, 4.5vw, 44px)"
+            >
+              Rizal <span class="text-acid">Mastery</span> Quiz
+            </h1>
+            <p class="hero-lead" style="max-width: 560px; margin: 0 auto 24px">
+              Ready to test how well you know José Rizal beyond the monument?
+              Answer 10 fact-checked multiple-choice questions on real dates,
+              ships, degrees, novels, and reforms.
+            </p>
+            <div
+              class="hero-stats-grid"
+              style="max-width: 440px; margin: 0 auto 28px"
+            >
+              <div class="mini-stat">
+                <span class="mini-val" style="font-size: 26px">10</span>
+                <span class="mini-label">Multiple-choice questions</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-val" style="font-size: 26px">Instant</span>
+                <span class="mini-label">Historical explanations</span>
+              </div>
+            </div>
+            <button class="btn-primary" id="quiz-start-btn">Start Now</button>
+          </div>
+
+          <div id="quiz-active-wrap" class="hidden">
+            <div class="quiz-header">
+              <div>
+                <p class="eyebrow">KNOWLEDGE CHECK</p>
+                <h1 class="section-title" style="margin-bottom: 4px">
+                  Rizal Mastery Quiz
+                </h1>
+              </div>
+              <div class="quiz-progress-pill" id="quiz-progress-pill">
+                Question 1 of 10
+              </div>
+            </div>
+
+            <div id="quiz-body">
+              <div class="quiz-bar">
+                <div class="quiz-bar-fill" id="quiz-bar-fill"></div>
+              </div>
+              <h2 class="quiz-q-title" id="quiz-q-title"></h2>
+              <div class="quiz-opt-list" id="quiz-opt-list"></div>
+              <div class="quiz-feedback hidden" id="quiz-feedback"></div>
+              <div class="quiz-footer-row">
+                <button class="btn-primary hidden" id="quiz-next-btn">
+                  Next Question
+                </button>
+              </div>
+            </div>
+
+            <div id="quiz-summary" class="hidden">
+              <p class="eyebrow">FINAL SCORE</p>
+              <h2 class="score-big" id="final-score-text">0 / 10</h2>
+              <p class="hero-lead" id="final-score-msg"></p>
+              <div class="hero-cta-row">
+                <button class="btn-primary" id="download-quiz-png">
+                  Download Score Card (PNG)
+                </button>
+                <button class="btn-secondary" id="restart-quiz-btn">
+                  Retake Quiz
+                </button>
+                <button class="btn-secondary" id="copy-quiz-link">
+                  Share Result Link
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast-banner" id="toast" aria-live="polite"></div>
+    <script src="../scripts/common.js"></script>
+    <script src="../scripts/quiz.js"></script>
+  </body>
+</html>

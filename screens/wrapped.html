@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>J.P. Rizal's Wrapped — Rizal Wrapped</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..900;1,9..40,700&family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-dot"></span>
+          <span>RIZAL WRAPPED</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-tabs" id="nav-tabs" aria-label="Main navigation">
+          <a href="index.html" class="nav-tab">Home</a>
+          <a href="wrapped.html" class="nav-tab active">J.P. Rizal's Wrapped</a>
+          <a href="quiz.html" class="nav-tab">Knowledge Check</a>
+          <a href="archive.html" class="nav-tab">Archive &amp; Network</a>
+          <a href="archetype.html" class="nav-tab">Rizal Archetype</a>
+          <a href="about.html" class="nav-tab">About &amp; References</a>
+          <button
+            class="share-pill mobile-share"
+            id="mobile-share-btn"
+            title="Copy shareable link"
+          >
+            Share Link
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="tab-panel active">
+        <div class="wrapped-stage">
+          <div class="story-frame" id="story-frame" data-theme="cover">
+            <div class="mesh-bg" id="mesh-bg" aria-hidden="true"></div>
+            <div class="floating-shapes" aria-hidden="true">
+              <span class="shape shape-1"></span>
+              <span class="shape shape-2"></span>
+              <span class="shape shape-3"></span>
+            </div>
+
+            <header class="story-hud">
+              <div class="progress-track" id="progress-track"></div>
+              <div class="hud-row">
+                <div class="hud-controls">
+                  <button
+                    id="audio-btn"
+                    class="hud-btn"
+                    title="Toggle Ambient Beat"
+                    aria-label="Toggle Ambient Beat"
+                  >
+                    <span id="audio-icon">🔇</span>
+                  </button>
+                  <button
+                    id="pause-btn"
+                    class="hud-btn"
+                    title="Pause / Resume (Space)"
+                    aria-label="Pause or Resume"
+                  >
+                    <span id="pause-icon">⏸</span>
+                  </button>
+                </div>
+              </div>
+            </header>
+
+            <button
+              class="tap-zone tap-left"
+              id="tap-left"
+              aria-label="Previous slide"
+            ></button>
+            <button
+              class="tap-zone tap-right"
+              id="tap-right"
+              aria-label="Next slide"
+            ></button>
+
+            <div class="slides-container" id="slides-container">
+              <section class="slide active" data-index="0" data-theme="cover">
+                <div class="slide-inner center-content">
+                  <p class="eyebrow pill-dark">RZL110 · MAPÚA UNIVERSITY</p>
+                  <h1 class="hero-title">
+                    <span class="line-acid">RIZAL</span>
+                    <span class="line-white">WRAPPED</span>
+                  </h1>
+                  <p class="hero-sub">
+                    Decoding the Polymath Behind the Monument — José P. Rizal
+                  </p>
+                  <button class="cta-btn interactive" id="start-btn">
+                    <strong>Tap to Start</strong>
+                  </button>
+                </div>
+              </section>
+
+              <!-- CARD 1: HOMESCHOOLED ERA -->
+              <section class="slide" data-index="1" data-theme="homeschool">
+                <div class="slide-inner">
+                  <p class="eyebrow">EARLY EDUCATION · CALAMBA</p>
+                  <h2 class="slide-title">
+                    Literally Homeschooled by a Genius
+                  </h2>
+                  <div class="big-stat-wrap">
+                    <span class="big-stat counter" data-target="3">0</span>
+                    <span class="big-suffix">years old</span>
+                  </div>
+                  <p class="slide-desc">
+                    His first teacher was his mother,
+                    <strong>Doña Teodora Alonso</strong>, who taught him the
+                    alphabet at age 3. By age 5, he could already read and write
+                    before graduating to private tutors at home.
+                  </p>
+                  <div class="chip-grid">
+                    <span class="chip">Teodora Alonso (1st Teacher)</span>
+                    <span class="chip">Maestro Celestino</span>
+                    <span class="chip">Maestro Lucas Padua</span>
+                    <span class="chip">Leon Monroy (Latin &amp; Spanish)</span>
+                  </div>
+                </div>
+              </section>
+
+              <!-- CARD 2: LANGUAGE & MIND -->
+              <section class="slide" data-index="2" data-theme="polyglot">
+                <div class="slide-inner">
+                  <p class="eyebrow">LANGUAGE &amp; MIND</p>
+                  <h2 class="slide-title">Polyglot Era Was Unmatched</h2>
+                  <div class="big-stat-wrap">
+                    <span class="big-stat counter" data-target="22">0</span>
+                    <span class="big-suffix">+</span>
+                  </div>
+                  <p class="slide-desc">
+                    Languages &amp; dialects studied, built by memorizing
+                    <strong>5 root words every night</strong>, definitely not
+                    magic.
+                  </p>
+                  <div class="chip-grid">
+                    <span class="chip">Tagalog</span
+                    ><span class="chip">Spanish</span
+                    ><span class="chip">English</span>
+                    <span class="chip">French</span
+                    ><span class="chip">German</span
+                    ><span class="chip">Latin</span>
+                    <span class="chip">Greek</span
+                    ><span class="chip">Hebrew</span
+                    ><span class="chip">Japanese</span>
+                    <span class="chip">Italian</span
+                    ><span class="chip">Arabic</span
+                    ><span class="chip">Catalan</span>
+                  </div>
+                </div>
+              </section>
+
+              <!-- CARD 3: TRAVEL & NETWORK -->
+              <section class="slide" data-index="3" data-theme="travel">
+                <div class="slide-inner">
+                  <p class="eyebrow">GLOBAL FOOTPRINT</p>
+                  <h2 class="slide-title">He Basically Lived on a Steamship</h2>
+                  <div class="big-stat-wrap">
+                    <span class="big-stat counter" data-target="40000">0</span>
+                    <span class="big-suffix">km+</span>
+                  </div>
+                  <p class="slide-desc">
+                    Approximate distance traveled across Asia, Europe, and
+                    America on a student budget.
+                  </p>
+                  <div
+                    class="route-strip interactive"
+                    aria-label="Travel route stops"
+                  >
+                    <div class="route-node">
+                      <strong>Calamba</strong><span>Home</span>
+                    </div>
+                    <div class="route-node">
+                      <strong>Madrid</strong><span>Medicine &amp; Arts</span>
+                    </div>
+                    <div class="route-node">
+                      <strong>Paris</strong><span>Ophthalmology</span>
+                    </div>
+                    <div class="route-node">
+                      <strong>Berlin</strong><span>Noli Me Tángere</span>
+                    </div>
+                    <div class="route-node">
+                      <strong>Ghent</strong><span>El Filibusterismo</span>
+                    </div>
+                    <div class="route-node">
+                      <strong>Dapitan</strong><span>Exile &amp; Science</span>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- CARD 4: BUDGET & PRIORITIES -->
+              <section class="slide" data-index="4" data-theme="budget">
+                <div class="slide-inner">
+                  <p class="eyebrow">REAL STRUGGLES</p>
+                  <h2 class="slide-title">The Madrid Struggle Was Real</h2>
+                  <p class="slide-desc">
+                    During the Hacienda de Calamba crisis, allowance delays
+                    forced ruthless prioritization.
+                  </p>
+                  <div class="bar-chart" id="budget-bars">
+                    <div class="bar-item">
+                      <div class="bar-label">
+                        <span>Room &amp; Basic Meals</span><span>45%</span>
+                      </div>
+                      <div class="bar-track">
+                        <div
+                          class="bar-fill"
+                          style="--w: 45%; --c: #c4f000"
+                        ></div>
+                      </div>
+                    </div>
+                    <div class="bar-item">
+                      <div class="bar-label">
+                        <span>Books &amp; Tuition</span><span>30%</span>
+                      </div>
+                      <div class="bar-track">
+                        <div
+                          class="bar-fill"
+                          style="--w: 30%; --c: #1db954"
+                        ></div>
+                      </div>
+                    </div>
+                    <div class="bar-item">
+                      <div class="bar-label">
+                        <span>Printing &amp; Pamphlets</span><span>15%</span>
+                      </div>
+                      <div class="bar-track">
+                        <div
+                          class="bar-fill"
+                          style="--w: 15%; --c: #ff2e93"
+                        ></div>
+                      </div>
+                    </div>
+                    <div class="bar-item">
+                      <div class="bar-label">
+                        <span>Lottery &amp; Leisure (Rare)</span
+                        ><span>10%</span>
+                      </div>
+                      <div class="bar-track">
+                        <div
+                          class="bar-fill"
+                          style="--w: 10%; --c: #ff7a00"
+                        ></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="callout-card">
+                    “He skipped meals to buy secondhand books and keep his
+                    printing dreams alive.”
+                  </div>
+                </div>
+              </section>
+
+              <!-- CARD 5: LETTER NETWORK -->
+              <section class="slide" data-index="5" data-theme="network">
+                <div class="slide-inner">
+                  <p class="eyebrow">19TH-CENTURY INTERNET</p>
+                  <h2 class="slide-title">His Letter Network Hit Different</h2>
+                  <p class="slide-desc">
+                    Tap a correspondent to see what kept the reform movement
+                    connected.
+                  </p>
+                  <div class="network-grid interactive" id="network-grid">
+                    <button class="net-node active" data-person="blumentritt">
+                      Ferdinand Blumentritt
+                    </button>
+                    <button class="net-node" data-person="delpilar">
+                      Marcelo H. del Pilar
+                    </button>
+                    <button class="net-node" data-person="paciano">
+                      Paciano Rizal
+                    </button>
+                    <button class="net-node" data-person="jaena">
+                      Graciano López Jaena
+                    </button>
+                  </div>
+                  <div class="net-detail-card" id="net-detail">
+                    <h3 id="net-name">Ferdinand Blumentritt</h3>
+                    <p id="net-role">
+                      Austrian ethnologist &amp; lifelong best friend
+                    </p>
+                    <p id="net-note">
+                      Exchanged hundreds of scholarly letters correcting
+                      colonial distortions about Philippine history and culture.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
+              <!-- CARD 6: RELEASES -->
+              <section class="slide" data-index="6" data-theme="releases">
+                <div class="slide-inner">
+                  <p class="eyebrow">TOP OUTPUTS</p>
+                  <h2 class="slide-title">Rizal's Top 4 Defining Releases</h2>
+                  <p class="slide-desc">
+                    Tap any release to reveal its core historical impact.
+                  </p>
+                  <div class="release-list interactive" id="release-list">
+                    <div
+                      class="release-item active"
+                      data-fact="Exposed systemic colonial abuses through satire and vivid character arcs across Philippine society."
+                    >
+                      <span class="rank">01</span>
+                      <div>
+                        <strong>Noli Me Tángere</strong
+                        ><span>1887 · Berlin</span>
+                      </div>
+                    </div>
+                    <div
+                      class="release-item"
+                      data-fact="A darker, sharper sequel examining revolution, frustration, and the high cost of stalled reform."
+                    >
+                      <span class="rank">02</span>
+                      <div>
+                        <strong>El Filibusterismo</strong
+                        ><span>1891 · Ghent</span>
+                      </div>
+                    </div>
+                    <div
+                      class="release-item"
+                      data-fact="Annotated a 1609 chronicle to prove pre-colonial Filipinos had thriving governance, trade, and literacy."
+                    >
+                      <span class="rank">03</span>
+                      <div>
+                        <strong>Sucesos de las Islas Filipinas</strong
+                        ><span>1890 · Annotated</span>
+                      </div>
+                    </div>
+                    <div
+                      class="release-item"
+                      data-fact="Urged Malolos women to claim education and critical thinking as tools of civic liberation."
+                    >
+                      <span class="rank">04</span>
+                      <div>
+                        <strong>To the Young Women of Malolos</strong
+                        ><span>1889 · Essay</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="callout-card" id="release-fact">
+                    Exposed systemic colonial abuses through satire and vivid
+                    character arcs across Philippine society.
+                  </div>
+                </div>
+              </section>
+
+              <!-- CARD 7: DAPITAN -->
+              <section class="slide" data-index="7" data-theme="dapitan">
+                <div class="slide-inner">
+                  <p class="eyebrow">EXILE &amp; SERVICE · 1892–1896</p>
+                  <h2 class="slide-title">The Dapitan Era</h2>
+                  <p class="slide-desc">
+                    After founding <strong>La Liga Filipina</strong> in Manila
+                    (1892), Governor-General Despujol deported him to Dapitan,
+                    Mindanao where he turned four years of exile into science,
+                    medicine, and community building.
+                  </p>
+                  <div class="chip-grid">
+                    <span class="chip">Exiled July 1892</span
+                    ><span class="chip">Medical Practice</span>
+                    <span class="chip">Community School</span
+                    ><span class="chip">Scientific Research</span>
+                    <span class="chip">Waterworks Project</span
+                    ><span class="chip">Debates w/ Fr. Pastells</span>
+                  </div>
+                </div>
+              </section>
+
+              <!-- CARD 8: REAL-LIFE FUN FACTS -->
+              <section class="slide" data-index="8" data-theme="funfacts">
+                <div class="slide-inner">
+                  <p class="eyebrow">BEYOND THE MONUMENT</p>
+                  <h2 class="slide-title">Peak Real-Life Fun Facts</h2>
+                  <div class="big-stat-wrap">
+                    <span class="big-stat">5'3"</span>
+                    <span class="big-suffix">tall</span>
+                  </div>
+                  <p class="slide-desc">
+                    He may have stood around 5'3" with a 25"–26" waist, but his
+                    real-life lore was massive, from breakfast favorites to
+                    science discoveries.
+                  </p>
+                  <div class="chip-grid">
+                    <span class="chip">Breakfast: Tuyo &amp; Hot Choco</span>
+                    <span class="chip">Fav Fruits: Mango &amp; Lanzones</span>
+                    <span class="chip">Won ₱6,200 Lottery (1892)</span>
+                    <span class="chip">3 Species Named After Him</span>
+                    <span class="chip">Dog: Usman</span>
+                    <span class="chip">Early PH Comics Sketcher</span>
+                  </div>
+                </div>
+              </section>
+              <section class="slide" data-index="9" data-theme="share">
+                <div class="slide-inner center-content">
+                  <p class="eyebrow" style="margin-bottom: 6px">
+                    SCROLL &amp; DOWNLOAD EACH CARD <br />
+                    <br />
+                  </p>
+                  <div
+                    class="summary-scroll-list interactive"
+                    id="summary-scroll-list"
+                  ></div>
+                  <div class="share-actions interactive">
+                    <button class="ghost-btn" id="copy-link-btn">
+                      Copy Link
+                    </button>
+                    <button class="cta-btn" id="replay-btn">
+                      Replay Story
+                    </button>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <button
+              class="nav-arrow prev"
+              id="prev-btn"
+              aria-label="Previous slide"
+            >
+              ‹
+            </button>
+            <button
+              class="nav-arrow next"
+              id="next-btn"
+              aria-label="Next slide"
+            >
+              ›
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast-banner" id="toast" aria-live="polite"></div>
+    <script src="../scripts/common.js"></script>
+    <script src="../scripts/wrapped.js"></script>
+  </body>
+</html>
