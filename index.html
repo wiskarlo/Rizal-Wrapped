@@ -2,10 +2,66 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="refresh" content="0; url=screens/index.html" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="0.6; url=screens/index.html" />
     <title>Rizal Wrapped 2026</title>
-  </head>
-  <body>
-    <p>Redirecting to <a href="screens/index.html">Rizal Wrapped</a>...</p>
-  </body>
-</html>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700;900&family=Inter:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        background-color: #09090b;
+        background-image:
+          radial-gradient(
+            circle at 75% 25%,
+            rgba(196, 240, 0, 0.14),
+            transparent 45%
+          ),
+          radial-gradient(
+            circle at 20% 80%,
+            rgba(29, 185, 84, 0.12),
+            transparent 45%
+          ),
+          radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        background-size:
+          100% 100%,
+          100% 100%,
+          28px 28px;
+        color: #ffffff;
+        font-family: "Inter", sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        overflow: hidden;
+      }
+
+      .loader-card {
+        width: 100%;
+        max-width: 420px;
+        padding: 40px 32px;
+        border-radius: 28px;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(12px);
+        text-align: center;
+        animation: fadeIn 0.4s ease;
+      }
+
+      .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 18px;
+        border-radius: 999px;
+        background:
