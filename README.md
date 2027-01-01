@@ -1,4 +1,4 @@
-# Rizal Wrapped 2026
+# Rizal Wrapped
 
 An interactive digital humanities web application inspired by **Spotify Wrapped**, created for **Life and Works of José Rizal (RZL110)** at **Mapúa University**. Rather than presenting José Rizal as a distant monument, this project reframes him as a disciplined student, polyglot, writer, scientist, and peaceful reformer through bite-sized story cards and interactive quizzes.
 
